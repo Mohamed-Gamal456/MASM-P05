@@ -1,0 +1,19 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+**/bin/
+**/obj/
+
+# Local Irvine configuration
+**/Irvine.local.props
+
+# External Irvine library
+Libraries/Irvine/
+
+# Windows
+Thumbs.db
+.DS_Store
