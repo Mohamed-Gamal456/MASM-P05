@@ -1,9 +1,6 @@
-.code
 
-CalculateAccumulation PROC
-
-    
-.code
+; Accumulation.asm
+; Calculate accumulation and store intermediate results
 
 CalculateAccumulation PROC
 
@@ -35,16 +32,10 @@ AccumulationLoop:
     inc esi
     add edi, 2
 
-    ; Repeat 8 times
     loop AccumulationLoop
 
     ; Store final result
     mov decodedValue, ax
-
-    ret
-
-CalculateAccumulation ENDP
-
 
     ret
 
